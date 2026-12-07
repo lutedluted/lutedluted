@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋 Hi, I'm Lutedluted
 
-<!--
-**lutedluted/lutedluted** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 **AI 独立开发者** | 专注于利用 AI 打造实用、硬核的生产力工具
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔥 明星项目：牛来 (Niulai)
+> *基于 AI 驱动的智能看盘复盘系统，量化数据分析，一站式复盘利器。*
+
+*(如果你有截好的牛来界面图，可以把图片放到仓库的 `docs/images/` 目录里，然后在这里写上：`![牛来界面](docs/images/niulai.png)` )*
+
+---
+
+### 🚀 更多作品
+
+| 项目名称 | 一句话简介 | 核心技术 |
+| :--- | :--- | :--- |
+| **✍️ 句芒 (Jumang)** | 多模块协同的自动化内容生产引擎 | Node.js / LLM 调度 |
+| **🌍 GeoBrief** | 地理与区域信息智能简报工具 | Python / 数据接入 |
+
+---
+
+### 🛠️ 技术栈 & 理念
+- 💻 正在折腾：Python, Node.js, Vue, LLM 智能体开发
+- 💡 开发理念：少废话，直接跑（Just Run It）
+
+---
+*“因为有 AI，所以一个人也能活成一支军队。”*
