@@ -6,6 +6,11 @@
 
 ### 🔥 明星项目：牛来 (Niulai)
 > *基于 AI 驱动的智能看盘复盘系统，量化数据分析，一站式复盘利器。*
+
+> 把你的看盘逻辑整合成一套：独特之处不在某个功能，而在"这是一个老手的视角"。
+
+> 📊量化里最稀缺的是"想法"，也就是什么样的形态、什么样的环境值得买。代码和计算现在可以让AI去做，但想法得靠人。有丰富的看盘经验，这是真正的价值。很多懂技术的人写了一堆代码，却想不出值得验证的规律。
+
 > 以下是软件的部分截图：
 > <img width="1909" height="891" alt="image" src="https://github.com/user-attachments/assets/7128ea97-f60c-4c93-9990-314df0fb235c" />
 <img width="1466" height="615" alt="image" src="https://github.com/user-attachments/assets/6e1c01d1-d3fa-4f1a-adfd-7a1b7ad9881c" />
@@ -30,7 +35,21 @@
 | 项目名称 | 一句话简介 | 核心技术 |
 | :--- | :--- | :--- |
 | **✍️ 句芒 (Jumang)** | 多模块协同的自动化内容生产引擎 | Node.js / LLM 调度 |
-| **🌍 GeoBrief** | 地理与区域信息智能简报工具 | Python / 数据接入 |
+<img width="1887" height="744" alt="image" src="https://github.com/user-attachments/assets/3e92dc75-2d64-4f01-9010-21069588c20b" />
+<img width="1882" height="824" alt="image" src="https://github.com/user-attachments/assets/2698bdd6-c7b9-418e-8a6b-20edd740d04e" />
+<img width="1891" height="857" alt="image" src="https://github.com/user-attachments/assets/71732a2a-e2de-4a93-a32d-316ecff4d21c" />
+<img width="1077" height="775" alt="image" src="https://github.com/user-attachments/assets/a8c2cfbd-360c-4093-a1a5-7fb3aa7cefb1" />
+<img width="1237" height="749" alt="image" src="https://github.com/user-attachments/assets/976fc937-7178-426e-8a43-693a47472b82" />
+
+| **🌍 GeoBrief** | GEO优化区别于其他GEO最大的特征是溯源和竞品分析同时加入自动写稿+推送到站内 | Python / 数据接入 |
+<img width="1850" height="703" alt="image" src="https://github.com/user-attachments/assets/eefab5c9-e3a9-424d-a82d-cf30c5b26c90" />
+<img width="1864" height="576" alt="image" src="https://github.com/user-attachments/assets/1e70df68-e431-41b4-bef5-5d816cd30e7f" />
+<img width="1856" height="796" alt="image" src="https://github.com/user-attachments/assets/f37f469e-fa03-43f8-9766-1da09bd898b4" />
+
+<img width="1676" height="843" alt="image" src="https://github.com/user-attachments/assets/b112a040-dcac-48a1-9e31-26fdda26a90b" />
+<img width="1705" height="802" alt="image" src="https://github.com/user-attachments/assets/3efe5f14-dd5e-427d-abf7-dce92e0e1e8e" />
+<img width="1683" height="857" alt="image" src="https://github.com/user-attachments/assets/9be13a4a-1f40-4dcd-9446-db2195e90fbe" />
+<img width="1637" height="815" alt="image" src="https://github.com/user-attachments/assets/3b36cd5d-00e5-438d-9508-1338ffda230c" />
 
 ---
 
@@ -39,4 +58,4 @@
 - 💡 开发理念：少废话，直接跑（Just Run It）
 
 ---
-*“因为有 AI，所以一个人也能活成一支军队。”*
+*“AI的最大价值是 , 现场需求转化：直接和业务方、一线用户沟通，把模糊的业务痛点拆解成可落地的技术方案。”*
