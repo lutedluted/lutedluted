@@ -1,4 +1,4 @@
-<img width="1258" height="827" alt="image" src="https://github.com/user-attachments/assets/37f29a4f-b8d4-43f7-b52b-f785e64d434d" /># 👋 Hi, I'm Lutedluted
+# 👋 Hi, I'm Lutedluted
 
 🎯 **AI 独立开发者** | 专注于利用 AI 打造实用、硬核的生产力工具
 
@@ -13,6 +13,7 @@
 
 > 以下是软件的部分截图：
 > <img width="1909" height="891" alt="image" src="https://github.com/user-attachments/assets/7128ea97-f60c-4c93-9990-314df0fb235c" />
+<img width="1258" height="827" alt="image" src="https://github.com/user-attachments/assets/37f29a4f-b8d4-43f7-b52b-f785e64d434d" />
 <img width="1466" height="615" alt="image" src="https://github.com/user-attachments/assets/6e1c01d1-d3fa-4f1a-adfd-7a1b7ad9881c" />
 <img width="1078" height="798" alt="image" src="https://github.com/user-attachments/assets/4316db9c-8603-411e-ba54-4dd75d763da2" />
 <img width="1661" height="739" alt="image" src="https://github.com/user-attachments/assets/85bd7177-bad1-4b38-b8ed-d43db2e60353" />
